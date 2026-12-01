@@ -2,7 +2,6 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  /* outline: dashed 1px black; */
 }
 
 body {
@@ -30,6 +29,20 @@ header {
   align-items: center;
 }
 
+.nav-interne {
+  background-color: #1d342eb3;
+  color: #fffadd;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  align-items: center;
+  gap: 24px;
+}
+
+.second-title {
+  font-size: 36px;
+  font-weight: bold;
+}
 .nav-header {
   display: flex;
   align-items: center;
@@ -46,29 +59,17 @@ header {
   color: #fffadd;
 }
 
-.button {
+.bouton {
   background-color: #fac15f;
   color: #333;
   padding: 8px;
   border-radius: 4px;
-  text-align: center;
 }
 
-.button-second {
+.bouton-second {
   background-color: #1d342e;
   color: #fac15f;
 }
-
-footer {
-  background-color: #1d342e;
-  color: #fac15f;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  padding: 48px 16px;
-}
-
-/* INDEX CSS */
 
 .horaire {
   display: flex;
@@ -108,6 +109,15 @@ footer {
 .nom-plat {
   color: #fac15f;
   font-size: 24px;
+}
+
+footer {
+  background-color: #1d342e;
+  color: #fac15f;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 48px 16px;
 }
 
 /* BRUNCH CSS */
